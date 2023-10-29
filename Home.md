@@ -46,7 +46,7 @@
      <li>
        <a href="">Setting Up New UI Screens</a>
        <ul>
-         <li><a href="Create And Setup New Screen Script"></a>
+         <li><a href="">Create And Setup New Screen Script</a>
          <li><a href="">Create And Setup New Screen Controller Script</a>
          <li><a href="">Assign correct UIDocument Source Asset</a>
        </ul>
