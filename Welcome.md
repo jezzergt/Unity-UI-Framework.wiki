@@ -2,6 +2,8 @@
 
 Here you will find all the documentation you require to get setup, modify and extend this template to your projects specific needs. 
 
+***
+
 
 ### Want to jump right in?
 Feeling like and eager beaver? Jump in to the quick start docs:
