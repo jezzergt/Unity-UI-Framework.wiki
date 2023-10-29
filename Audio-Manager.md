@@ -9,7 +9,7 @@ Here is a list of currently supported functions:
 | **SetMixerMasterVolume(float value)**    | Set the mixers Master Volume based on the float passed in  |
 | **SetMixerMusicVolume(float value)**     | Set the mixers Music Volume based on the float passed in  |
 | **SetMixerAmbienceVolume(float value)**  | Set the mixers Ambience Volume based on the float passed in  |
-| **SetMixerEffectsVolume(float value) **  | Set the mixers Effects Volume based on the float passed in  |
+| **SetMixerEffectsVolume(float value)**   | Set the mixers Effects Volume based on the float passed in  |
 | **SetMixerUIVolume(float value)**        | Set the mixers UI Volume based on the float passed in  |
 | **PlayMusicAudio(AudioClip clip)**       | Play Music with the passed in AudioClip to its designated AudioSource. Looping is enabled by default  |
 | **PlayAmbienceAudio(AudioClip clip)**    | Play Ambience sound effects with the passed in AudioClip to its designated AudioSource  |
