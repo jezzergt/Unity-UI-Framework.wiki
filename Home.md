@@ -1,6 +1,6 @@
 <div align="center">
  
-  <h1 align="center">Unity 2D (URP) Project Template - Documentation W.I.P</h1>
+  <h1 align="center">Unity UI Framework - Documentation W.I.P</h1>
 
 </div>
 
@@ -8,10 +8,10 @@
   <summary>Table of Contents</summary>
   <ol>
     <li>
-      <a href="https://github.com/jezzergt/2DProjectTemplate/wiki/Welcome#welcome-to-the-unity-2d-urp-project-template-wiki">Welcome</a>
+      <a href="https://github.com/jezzergt/Unity-UI-Framework/wiki/Welcome#welcome-to-the-unity-2d-urp-project-template-wiki">Welcome</a>
       <ul>
-        <li><a href="https://github.com/jezzergt/2DProjectTemplate/wiki/Welcome#want-to-jump-right-in">Want to Jump in?</a></li>
-        <li><a href="https://github.com/jezzergt/2DProjectTemplate/wiki/Welcome#looking-for-more">Looking for more?</a></li>
+        <li><a href="https://github.com/jezzergt/Unity-UI-Framework/wiki/Welcome#want-to-jump-right-in">Want to Jump in?</a></li>
+        <li><a href="https://github.com/jezzergt/Unity-UI-Framework/wiki/Welcome#looking-for-more">Looking for more?</a></li>
       </ul>
     </li>
     <li>
